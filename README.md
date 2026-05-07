@@ -45,5 +45,5 @@ Outside of coursework, I’m active in the **Mathematics Student Association** a
 
 ## Get in Touch
 
-- **LinkedIn:** [mike-buder](https://www.linkedin.com/in/mike-buder-5a08953b5)
+- **LinkedIn:** [mike-buder]([https://www.linkedin.com/in/mike-buder-5a08953b5/])
 - Open to research collaborations, paper discussions, and connecting with people working on ML.
