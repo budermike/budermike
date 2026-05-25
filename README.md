@@ -41,7 +41,7 @@ Outside of coursework, I’m active in the **Mathematics Student Association** a
 - **ML & deep learning:** PyTorch, Keras, NumPy, Matplotlib, Scipy, Pandas
 - **High-performance computing:** CUDA, MPI, OpenMP, OpenACC, Docker
 - **Databases:** PostgreSQL
-- **Tools:** Linux (Arch-based), Git, Ollama, PgAdmin
+- **Tools:** Linux, Git, PgAdmin
 
 ## Get in Touch
 
