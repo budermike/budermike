@@ -8,9 +8,9 @@ Applied Mathematics & Machine Learning student at the **University of Zurich**, 
 
 ## Research Interests
 
-I’m broadly interested in deep learning — both its mathematical foundations and its scientific applications. Areas I’m currently exploring:
+I’m broadly interested in deep learning, both its mathematical foundations and its scientific applications. Areas I’m currently exploring:
 
-- **Generative modeling** — continuous normalizing flows, neural ODEs, flow matching, diffusion
+- **Generative modeling** — continuous normalizing flows, neural ODEs, VAEs, diffusion
 - **Scientific machine learning** — deep learning for physics and the natural sciences
 - **Sequence modeling & representation learning** — Transformers, attention, embeddings
 - **Foundations of deep learning** — generalization, optimization, geometry of neural networks
@@ -19,7 +19,7 @@ I’m broadly interested in deep learning — both its mathematical foundations 
 ## Currently Working On
 
 - A **Continuous Normalizing Flow** implemented from scratch in PyTorch, applied to galaxy image generation on the Galaxy10 DECaLS dataset.
-- Reading deep learning literature daily — currently working through papers on generalization, flow matching, and the adjoint method.
+- Reading deep learning literature weekly — currently working through papers on generalization, flow matching, and the adjoint method.
 
 ## Featured Projects
 
