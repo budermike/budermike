@@ -1,6 +1,6 @@
 # Hi, I’m Mike
 
-Applied Mathematics & Machine Learning student at the **University of Zurich**, with a minor in Computer Science / Computational Science. Working toward a career in deep learning research.
+Applied Mathematics & Machine Learning student at the **University of Zurich**, with a minor in Computational Science. Working toward a career in deep learning research.
 
 > *Drawn to the hidden beauty of mathematics and the strange elegance of machines that learn.*
 
