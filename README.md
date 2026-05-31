@@ -31,9 +31,9 @@ Earlier coursework includes a VAE galaxy image generator, a CNN galaxy classifie
 
 ## Background
 
-My path to research has been non-traditional: apprenticeship → Swiss military service → BMS/Passerelle → UZH. Along the way I picked up leadership training (SVF-ASFC) and a maker mindset that I still bring to every project I take on.
+My path to research has been non-traditional: apprenticeship with BMS (simultaneously) → Swiss military service → Passerelle → UZH. Along the way I picked up leadership training (SVF-ASFC) and a maker mindset that I still bring to every project I take on.
 
-Outside of coursework, I’m active in the **Mathematics Student Association** at UZH, organizing events and running consultation sessions for fellow students.
+Outside of coursework, I'm active in the Mathematics Student Association at UZH, organizing events and running consultation sessions for fellow students. I also serve as Student Representative for the DM3L institute/Students.
 
 ## Tech Stack
 
